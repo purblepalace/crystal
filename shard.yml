@@ -1,0 +1,12 @@
+name: site
+version: 0.1.0
+
+targets:
+  site:
+    main: src/site.cr
+
+dependencies:
+  kemal:
+    github: kemalcr/kemal
+
+crystal: ">= 1.10.0"
