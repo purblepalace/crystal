@@ -1,6 +1,9 @@
-the simplest crystal + kemal website there is.
+ive had this on my desktop for like 3 weeks now and i figured i should upload it so i can just reuse it as a template instead of copy pasting folders...
+im new to github ive been on forgejo for like a year now ok.
 
-for future use!
+the simplest crystal + kemal website there is!!!!!
+
+for future personal use!
 
 ```
 cp -r crystal my-site
